@@ -1,5 +1,3 @@
-# AD8232 Ecg module
-
 | ![](https://i.imgur.com/6bCb0rd.jpg) | ![](https://i.imgur.com/m852QKj.jpg) |
 | :---: | :---: |
 | **AD8232 Ecg module** | **AD8232 Ecg module Pinout** |
