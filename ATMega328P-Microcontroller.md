@@ -1,5 +1,3 @@
-# ATMega328P Microcontroller
-
 | ![](https://i.imgur.com/X9zWFqX.png) | ![](https://i.imgur.com/6zZkxLd.png) |
 | :---: | :---: |
 | **ATMega328P Microcontroller** | **ATMega328P Pinout** |
