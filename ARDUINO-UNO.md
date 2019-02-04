@@ -1,4 +1,3 @@
-# ARDUINO UNO
 | ![](https://i.imgur.com/mQK21ax.jpg) | ![](https://i.imgur.com/zyBG31L.png) |
 | :---: | :---: |
 | **Arduino Uno** | **Arduino Uno Pin Diagram** |
