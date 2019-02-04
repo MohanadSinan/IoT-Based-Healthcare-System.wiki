@@ -1,5 +1,3 @@
-# Breadboard
-
 | ![](https://i.imgur.com/2wtw6h3.jpg) | ![](https://i.imgur.com/Wn9cYQb.png) |
 | :---: | :---: |
 | **Breadboard** | **Breadboard Connections Pinout** |
