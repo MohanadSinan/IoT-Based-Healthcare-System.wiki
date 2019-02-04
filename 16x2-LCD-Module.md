@@ -1,5 +1,3 @@
-# 16x2 LCD Module
-
 | ![](https://i.imgur.com/Cf2CIRF.jpg) | ![](https://i.imgur.com/M4AGXqy.png) |
 | :---: | :---: |
 | 16x2 LCD Module | 16x2 LCD Module Pinout |
