@@ -1,4 +1,3 @@
-# DHT11 Temperature and Humidity Sensor
 | ![](https://i.imgur.com/xChE6H7.jpg) | ![](https://i.imgur.com/wG1RNkT.jpg) |
 | :---: | :---: |
 | DHT11 Temperature and Humidity Sensor | DHT11 Sensor Pinout |
