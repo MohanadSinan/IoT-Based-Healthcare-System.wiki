@@ -1,4 +1,3 @@
-# LM35 Temperature Sensor
 ![](https://i.imgur.com/Za57ybm.png)
 
 ## Description
