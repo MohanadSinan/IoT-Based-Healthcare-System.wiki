@@ -100,4 +100,4 @@ ECG’s are notoriously noisy. This is because you are measuring muscle activati
 - Biological signal acquisition
 
 ## Component Datasheet
-[AD8232 Ecg module Datasheet](Project/Datasheets/AD8232.pdf)
+[AD8232 Ecg module Datasheet](https://github.com/MohanadSinan/IoT-Based-Healthcare-System/blob/master/Project/Datasheets/AD8232.pdf)
