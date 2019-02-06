@@ -3,8 +3,8 @@
 | **AD8232 Ecg module** | **AD8232 Ecg module Pinout** |
 
 ## Features and Specifications
-- Operating Voltage - 3.3V
-- Analog Output
+- Operating Voltage: **3.3V**
+- **Analog Output**
 - Leads-Off Detection
 - Shutdown Pin
 - LED Indicator
