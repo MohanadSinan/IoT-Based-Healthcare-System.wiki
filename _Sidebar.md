@@ -1,7 +1,7 @@
 | Contents |
 | --- |
 | [Setup Guide](Setup-Guide) |
-| [ARDUINO UNO](ARDUINO-UNO) |
+| [ARDUINO UNO RV3](ARDUINO-UNO-RV3) |
 | [ATMega328P Microcontroller](ATMega328P-Microcontroller) |
 | [ESP8266 WiFi Module](ESP8266----WiFi-Module) |
 | [Pulse Sensor](Pulse-Sensor) |
