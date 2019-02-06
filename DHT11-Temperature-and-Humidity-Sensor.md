@@ -1,6 +1,6 @@
 | ![](https://i.imgur.com/xChE6H7.jpg) | ![](https://i.imgur.com/wG1RNkT.jpg) |
 | :---: | :---: |
-| DHT11 Temperature and Humidity Sensor | DHT11 Sensor Pinout |
+| **DHT11 Temperature and Humidity Sensor** | **DHT11 Sensor Pinout** |
 
 ## Pin Identification and Configuration
 ### For Sensor
@@ -19,13 +19,13 @@
 | **4** | **Ground** | Connected to the ground of the circuit |
 
 ## Specifications
-- Operating Voltage: 3.5V to 5.5V
-- Operating current: 0.3mA (measuring) 60uA (standby)
-- Output: Serial data
-- Temperature Range: 0°C to 50°C
-- Humidity Range: 20% to 90%
-- Resolution: Temperature and Humidity both are 16-bit
-- Accuracy: ±1°C and ±1%
+- Operating Voltage: **3.5V to 5.5V**
+- Operating current: **0.3mA** _(measuring)_ **60uA** _(standby)_
+- Output: **Serial data**
+- Temperature Range: **0°C to 50°C**
+- Humidity Range: **20% to 90%**
+- Resolution: Temperature and Humidity both are **16-bit**
+- Accuracy: **±1°C and ±1%**
 
 > **Note:** The [**DHT11 datasheet**](#component-datasheet) can be found at the bottom of the page
 
