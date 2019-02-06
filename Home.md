@@ -9,6 +9,7 @@
 | [LM35 Temperature Sensor](LM35-Temperature-Sensor) |
 | [DHT11 Temperature and Humidity Sensor](DHT11-Temperature-and-Humidity-Sensor) |
 | [Breadboard](Breadboard) |
+| [I2C LCD Display](I2C-LCD-Display) |
 | [`16x2 LCD Module`](16x2-LCD-Module) |
 | [RGB LED](RGB-LED) |
 | [Resistors](Resistors) |
