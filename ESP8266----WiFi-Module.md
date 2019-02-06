@@ -1,6 +1,6 @@
 | ![](https://i.imgur.com/WyJpwaA.jpg) | ![](https://i.imgur.com/BQslUHb.png) |
 | :---: | :---: |
-| ESP8266 WiFi Module | ESP8266 Pinout |
+| **ESP8266 WiFi Module** | **ESP8266 Pinout** |
 
 ## ESP8266 Pin Configuration
 | Pin Number | Pin Name | Alternate Name | Normally used for | Alternate purpose |
@@ -17,12 +17,12 @@
 
 ## ESP8266 Features
 - Low cost, compact and powerful Wi-Fi Module
-- Power Supply: +3.3V only
-- Current Consumption: 100mA
-- I/O Voltage:  3.6V (max)
-- I/O source current: 12mA (max)
-- Built-in low power 32-bit MCU @ 80MHz
-- 512kB Flash Memory
+- Power Supply: **+3.3V only**
+- Current Consumption: **100mA**
+- I/O Voltage:  **3.6V (max)**
+- I/O source current: **12mA (max)**
+- Built-in low power **32-bit MCU @ 80MHz**
+- **512kB** Flash Memory
 - Can be used as Station or Access Point or both combined
 - Supports Deep sleep (<10uA)
 - Supports serial communication hence compatible with many development platform like Arduino
