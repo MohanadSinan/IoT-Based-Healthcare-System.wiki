@@ -5,8 +5,8 @@
 ## Features
 - Biometric Pulse Rate or Heart Rate detecting sensor
 - Plug and Play type sensor
-- Operating Voltage: +5V or +3.3V
-- Current Consumption: 4mA
+- Operating Voltage: **+5V or +3.3V**
+- Current Consumption: **4mA**
 - Inbuilt Amplification and Noise cancellation circuit.
 - Diameter: 0.625”
 - Thickness: 0.125” Thick
