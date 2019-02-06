@@ -5,10 +5,10 @@
 | [ATMega328P Microcontroller](ATMega328P-Microcontroller) |
 | [ESP8266 WiFi Module](ESP8266----WiFi-Module) |
 | [Pulse Sensor](Pulse-Sensor) |
-| [AD8232 Ecg module](#AD8232-Ecg-module) |
-| [LM35 Temperature Sensor](#LM35-Temperature-Sensor) |
+| [AD8232 Ecg module](AD8232-Ecg-module) |
+| [LM35 Temperature Sensor](LM35-Temperature-Sensor) |
 | [DHT11 Temperature and Humidity Sensor](DHT11-Temperature-and-Humidity-Sensor) |
-| [Breadboard](#Breadboard) |
+| [Breadboard](Breadboard) |
 | [16x2 LCD Module](16x2-LCD-Module) |
 | [RGB LED](RGB-LED) |
 | [Resistors](Resistors) |
