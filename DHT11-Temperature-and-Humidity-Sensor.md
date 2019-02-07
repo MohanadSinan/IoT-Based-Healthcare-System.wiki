@@ -161,7 +161,7 @@ void loop() {
 ````
 You should see the humidity and temperature readings displayed at two seconds intervals.
 
-If you don’t want to use pin 7 for the data signal, you can change the pin number in line 5 where it says `#define DHTP`IN 7`
+If you don’t want to use pin 7 for the data signal, you can change the pin number in line 5 where it says `#define DHTPIN 7`
 
 ## Applications
 - Measure temperature and humidity
