@@ -58,13 +58,6 @@ To learn about install a new library into your Arduino IDE go to this [Guide](ht
 * [`wire.zip`](https://github.com/MohanadSinan/IoT-Based-Healthcare-System/blob/master/Project/Libraries/wire.zip)
 
 ## Code
-Basic functions we use in code:
-* `lcd.begin(16,2);` //Defining 16 columns and 2 rows of lcd display
-* `lcd.backlight();` //To Power ON /OFF the back light
-* `lcd.setCursor(0,0);` //Defining positon to write from first row,first column .
-* `lcd.setCursor(0,1);` //Defining positon to write from second row,first column .
-* `lcd.print(" write here to print");` //You can write 16 Characters per line within quotations.
-* `lcd.clear();` //Clean the screen
 
 Hello World Sketch:
 ````C++
