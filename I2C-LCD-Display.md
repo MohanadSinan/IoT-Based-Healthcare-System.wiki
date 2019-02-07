@@ -52,9 +52,9 @@ Some of I2C LCD interfaces have pins (or solder pads) that can be changed to cha
 | SDA | A4 |
 | SCL | A5 |
 
-## Libraries
+## Libraries & Code
 To learn about install a new library into your Arduino IDE go to this [Guide](https://www.arduino.cc/en/Guide/Libraries).
-* [`LiquidCrystal_V1.2.1.zip`](https://github.com/MohanadSinan/IoT-Based-Healthcare-System/blob/master/Project/Libraries/LiquidCrystal_V1.2.1.zip)
+* [`LiquidCrystal_I2C.zip`](https://github.com/MohanadSinan/IoT-Based-Healthcare-System/blob/master/Project/Libraries/LiquidCrystal_I2C.zip)
 * [`wire.zip`](https://github.com/MohanadSinan/IoT-Based-Healthcare-System/blob/master/Project/Libraries/wire.zip)
 
 ## Code
