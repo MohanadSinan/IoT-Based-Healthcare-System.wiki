@@ -68,9 +68,6 @@ Basic functions we use in code:
 
 Hello World Sketch:
 ````C++
-//YWROBOT
-//Compatible with the Arduino IDE 1.0
-//Library version:1.1
 #include <Wire.h> 
 #include <LiquidCrystal_I2C.h>
 
@@ -78,23 +75,28 @@ LiquidCrystal_I2C lcd(0x27,20,4);  // set the LCD address to 0x27 for a 16 chars
 
 void setup()
 {
-  lcd.init();                      // initialize the lcd 
-  lcd.init();
-  // Print a message to the LCD.
-  lcd.backlight();
-  lcd.setCursor(3,0);
-  lcd.print("Hello, world!");
-  lcd.setCursor(2,1);
-  lcd.print("Ywrobot Arduino!");
-   lcd.setCursor(0,2);
-  lcd.print("Arduino LCM IIC 2004");
-   lcd.setCursor(2,3);
-  lcd.print("Power By Ec-yuan!");
+  lcd.backlight();                //To Power ON /OFF the back light
 }
 
 
 void loop()
 {
+  lcd.init();                     // initialize the lcd 
+
+  // Print a message to the LCD.
+  lcd.setCursor(2,0);             //Defining positon to write from third row,first column .
+  lcd.print("Hello, world!");     //You can write 16 Characters per line within quotations.
+  
+  delay(4000);                    // waits for 4 seconds
+  lcd.clear();                    //Clean the screen
+  
+  lcd.setCursor(3,0);             //Defining positon to write from fourth row,first column .
+  lcd.print("My name is");
+  lcd.setCursor(4,1);             //Defining positon to write from fifth row,second column .
+  lcd.print("Arduino!");
+  
+  delay(4000);                    // waits for 4 seconds
+
 }
 ````
 ### Finding the I2C Address
