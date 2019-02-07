@@ -97,7 +97,7 @@ Wiring the DHT11 to the Arduino is really easy, but the connections are differen
 
 > * R1: 10K Ohm pull up resistor
 
-## Code
+## Libraries & Code
 Before you can use the DHT11 on the Arduino, you’ll need to install the _DHT Sensor Library_ and _Adafruit Sensor Master_. It has all the functions needed to get the humidity and temperature readings from the sensor. It’s easy to install, just download the `DHT_sensor_library.zip` and `Adafruit_Sensor-master.zip` and open up the Arduino IDE. Then go to Sketch>Include Library>Add .ZIP Library and select the DHT_sensor_library.zip and Adafruit_Sensor-master.zip files.
 
 > * [DHT_sensor_library.zip](https://github.com/MohanadSinan/IoT-Based-Healthcare-System/blob/master/Project/Libraries/DHT_sensor_library.zip)
