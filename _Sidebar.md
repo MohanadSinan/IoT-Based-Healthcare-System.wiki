@@ -4,6 +4,7 @@
 | [ARDUINO UNO RV3](ARDUINO-UNO-RV3) |
 | [ATMega328P Microcontroller](ATMega328P-Microcontroller) |
 | [ESP8266 WiFi Module](ESP8266----WiFi-Module) |
+| [ESP8266 WeMos D1 mini](ESP8266-WeMos-D1-mini) |
 | [Pulse Sensor](Pulse-Sensor) |
 | [AD8232 Ecg module](AD8232-Ecg-module) |
 | [LM35 Temperature Sensor](LM35-Temperature-Sensor) |
