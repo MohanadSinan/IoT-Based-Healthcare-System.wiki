@@ -153,3 +153,7 @@ void loop()
   delay(5000);           // wait 5 seconds for next scan
 }
 ````
+> ![](https://i.stack.imgur.com/oZhjJ.gif)
+> 
+> * In this table, the char "°" is at col 0b1101, row 1111, (0xDF, or 223). But, you have to cast that value to a char before displaying, otherwise you will get the value (223), not the symbol.
+> * You can also just do `lcd.print("temp 27" "\xDF" "C")` to show temp `27°C` in one call.
