@@ -14,3 +14,4 @@
 | [`16x2 LCD Module`](16x2-LCD-Module) |
 | [RGB LED](RGB-LED) |
 | [Resistors](Resistors) |
+| [ThingSpeak](ThingSpeak) |
