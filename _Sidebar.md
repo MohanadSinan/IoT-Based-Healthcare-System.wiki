@@ -2,6 +2,7 @@
 | --- |
 | [Setup Guide](Setup-Guide) |
 | [ARDUINO UNO RV3](ARDUINO-UNO-RV3) |
+| [Arduino MEGA 2560 ESP8266 WIFI](Arduino-MEGA-2560---ESP8266-WIFI) |
 | [ATMega328P Microcontroller](ATMega328P-Microcontroller) |
 | [ESP8266 WiFi Module](ESP8266----WiFi-Module) |
 | [ESP8266 WeMos D1 mini](ESP8266-WeMos-D1-mini) |
